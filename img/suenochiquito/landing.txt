@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu Plan de Sueño · 7 noches según la edad de tu bebé · Sueño Chiquito</title>
+<meta name="description" content="Un plan de 7 noches para bebés de 4 a 24 meses, según su edad, sin dejarlo llorar solo. Cada noche escuchas un audio de 5 minutos. Garantía de las 7 Noches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#26304f;--noche2:#3b4672;--noche3:#1d2542;--lav:#ece9f7;--lav2:#d9d4ef;--crema:#fbf7f0;--luna:#e8b04b;--luna2:#c98f2c;--texto:#2e3448;--gris:#6b7088}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Source Sans 3','Segoe UI',system-ui,Arial,sans-serif;color:var(--texto);background:#fff;font-size:18px;line-height:1.6;padding-bottom:84px}
+h1,h2,h3,.btn,.tag,.precio,.num,.kicker{font-family:'Montserrat','Segoe UI',system-ui,Arial,sans-serif}
+img{max-width:100%}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+.angosto{max-width:760px}
+section{padding:68px 0}
+h2{font-size:34px;line-height:1.18;font-weight:800;color:var(--noche);letter-spacing:-.01em;margin-bottom:14px}
+h3{font-size:20px;line-height:1.3;font-weight:700;color:var(--noche);margin-bottom:6px}
+p+p{margin-top:12px}
+.tag{display:inline-block;font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:.12em;color:var(--luna2);margin-bottom:10px}
+.lead{font-size:20px;color:#454b63}
+.centro{text-align:center}
+.btn{display:inline-block;background:var(--luna);color:var(--noche3);text-decoration:none;font-weight:800;font-size:19px;padding:17px 32px;border-radius:14px;box-shadow:0 6px 0 var(--luna2);transition:transform .1s,box-shadow .1s;text-align:center}
+.btn:active{transform:translateY(4px);box-shadow:0 2px 0 var(--luna2)}
+.btn small{display:block;font-family:'Source Sans 3',sans-serif;font-weight:600;font-size:14px;opacity:.85;margin-top:2px}
+.debajo{font-size:15px;color:var(--gris);margin-top:12px}
+/* hero */
+.hero{background:linear-gradient(175deg,var(--noche3) 0%,#2d3866 60%,#47508a 100%);color:#fff;padding:54px 0 70px;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.kicker{display:inline-block;background:rgba(232,176,75,.15);color:var(--luna);border:1px solid rgba(232,176,75,.45);font-size:12.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:99px;margin-bottom:18px}
+.hero h1{font-size:46px;line-height:1.08;font-weight:800;letter-spacing:-.02em;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--luna)}
+.hero .lead{color:#dfe2f3;margin-bottom:26px}
+.hero .debajo{color:#c4c8e4}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips span{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);border-radius:99px;padding:6px 12px;font-size:14.5px;color:#e6e8f6}
+.estrella{position:absolute;width:3px;height:3px;border-radius:50%;background:#f5e7c4;opacity:.8}
+/* teléfono */
+.tel{width:270px;margin:0 auto;background:#141a30;border-radius:38px;padding:14px;box-shadow:0 24px 60px rgba(0,0,0,.45),inset 0 0 0 2px #2b3352}
+.pantalla{background:linear-gradient(180deg,#232c4d,#1a2140);border-radius:28px;padding:26px 18px 22px;color:#fff;min-height:470px;display:flex;flex-direction:column}
+.pantalla .hora{font:700 12px Montserrat;color:#aab0d6;text-align:center;margin-bottom:22px}
+.lunita{width:92px;height:92px;border-radius:50%;margin:6px auto 22px;box-shadow:-18px 10px 0 0 var(--luna)}
+.pantalla .t1{font:800 11px Montserrat;letter-spacing:.16em;color:var(--luna);text-align:center}
+.pantalla .t2{font:800 21px Montserrat;text-align:center;margin:6px 0 4px}
+.pantalla .t3{font-size:14px;color:#c4c8e4;text-align:center}
+.barra{height:5px;background:rgba(255,255,255,.15);border-radius:9px;margin:26px 0 8px;overflow:hidden}
+.barra i{display:block;width:38%;height:100%;background:var(--luna)}
+.tiempos{display:flex;justify-content:space-between;font-size:12px;color:#aab0d6}
+.ctrl{display:flex;justify-content:center;align-items:center;gap:26px;margin-top:18px}
+.ctrl b{width:58px;height:58px;border-radius:50%;background:var(--luna);display:flex;align-items:center;justify-content:center}
+.ctrl b:after{content:"";width:0;height:0;border-left:16px solid var(--noche3);border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.ctrl span{width:22px;height:22px;border-radius:50%;border:2px solid #6c74a3}
+.frase{margin-top:auto;background:rgba(255,255,255,.07);border-radius:14px;padding:12px 14px;font-size:14px;color:#e6e8f6;font-style:italic;text-align:center}
+/* escena */
+.escena{background:var(--crema)}
+.linea-t{border-left:3px solid var(--lav2);margin:26px 0 0 8px;padding-left:22px}
+.hito{position:relative;padding:0 0 18px}
+.hito:before{content:"";position:absolute;left:-30px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--noche2);border:3px solid var(--crema)}
+.hito b{font-family:Montserrat;color:var(--noche);font-size:16px;display:block}
+.hito.fuerte:before{background:var(--luna)}
+.remate{margin-top:10px;font-size:21px;font-weight:700;color:var(--noche)}
+/* dato */
+.dato{background:var(--noche);color:#fff}
+.dato .wrap{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+.num{font-size:84px;font-weight:800;color:var(--luna);line-height:1}
+.num small{display:block;font-size:17px;color:#c4c8e4;font-weight:700;margin-top:6px}
+.dato h2{color:#fff}
+.dato p{color:#dfe2f3}
+.fuente{font-size:13.5px;color:#9ea4c9;margin-top:14px}
+.fuente a{color:#c4c8e4}
+/* tarjetas */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:30px}
+.card{background:#fff;border:1px solid #e4e1f2;border-radius:18px;padding:24px;box-shadow:0 8px 24px rgba(38,48,79,.06)}
+.card .ico{font-size:30px;margin-bottom:10px}
+.card p{font-size:16.5px;color:#4a5070}
+.no{background:#fff6f2;border-color:#f6d9cc}
+/* pasos */
+.pasos{counter-reset:p;display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.paso{background:var(--lav);border-radius:18px;padding:22px 20px;position:relative}
+.paso:before{counter-increment:p;content:counter(p);font:800 15px Montserrat;color:#fff;background:var(--noche);width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.paso p{font-size:16px;color:#4a5070}
+/* noches */
+.noches{background:var(--crema)}
+.lista-noches{display:grid;grid-template-columns:repeat(7,1fr);gap:10px;margin-top:30px}
+.noche{background:#fff;border-radius:16px;padding:16px 12px;text-align:center;border:1px solid #ece6d8}
+.noche b{display:block;font:800 12px Montserrat;letter-spacing:.12em;color:var(--luna2);margin-bottom:6px}
+.noche span{font:700 15px/1.25 Montserrat;color:var(--noche)}
+.noche i{display:block;font-style:normal;font-size:13.5px;color:var(--gris);margin-top:6px;line-height:1.35}
+/* luna */
+.luna-sec .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:center}
+.avatar{width:220px;height:220px;border-radius:50%;margin:0 auto;background:radial-gradient(circle at 35% 35%,#3b4672,#1d2542);position:relative;box-shadow:0 18px 40px rgba(38,48,79,.25)}
+.avatar:after{content:"";position:absolute;width:110px;height:110px;border-radius:50%;left:62px;top:52px;box-shadow:-22px 12px 0 0 var(--luna)}
+.ia{background:var(--lav);border-radius:14px;padding:14px 16px;font-size:16px;margin-top:16px;color:#3d4363}
+/* oferta */
+.oferta{background:linear-gradient(175deg,var(--noche3),#2d3866);color:#fff}
+.oferta h2{color:#fff}
+.caja{background:#fff;color:var(--texto);border-radius:22px;max-width:680px;margin:30px auto 0;padding:30px;box-shadow:0 24px 60px rgba(0,0,0,.3)}
+.item{display:flex;gap:14px;padding:14px 0;border-bottom:1px solid #eceaf5}
+.item:last-of-type{border-bottom:none}
+.item .ic{font-size:24px;flex:none;width:34px;text-align:center}
+.item b{color:var(--noche)}
+.item p{font-size:15.5px;color:var(--gris);margin-top:2px}
+.bono{font:800 11px Montserrat;letter-spacing:.1em;color:#fff;background:var(--luna2);border-radius:6px;padding:2px 7px;margin-right:6px;vertical-align:2px}
+.total{background:var(--crema);border-radius:16px;padding:20px;margin-top:20px;text-align:center}
+.total .antes{font-size:17px;color:var(--gris)}
+.total .antes s{color:#a0a4b8}
+.precio{font-size:46px;font-weight:800;color:var(--noche);line-height:1.1;margin:4px 0}
+.total .hasta{font-size:15px;color:#6b5a2e;background:#fff3d6;border-radius:10px;padding:8px 12px;display:inline-block;margin-top:6px}
+.caja .btn{display:block;margin-top:20px}
+.pagos{font-size:14.5px;color:var(--gris);text-align:center;margin-top:12px}
+/* garantía */
+.garantia .wrap{display:grid;grid-template-columns:auto 1fr;gap:34px;align-items:center}
+.sello{width:150px;height:150px;border-radius:50%;background:var(--noche);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:6px solid var(--luna);box-shadow:0 0 0 6px var(--lav)}
+.sello b{font:800 34px Montserrat;color:var(--luna);line-height:1}
+.sello span{font:700 12px/1.2 Montserrat;letter-spacing:.08em;margin-top:6px}
+/* seguro */
+.seguro{background:var(--lav)}
+.seguro ul{list-style:none;margin-top:18px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.seguro li{padding-left:30px;position:relative;font-size:17px}
+.seguro li:before{content:"✓";position:absolute;left:0;top:0;font-weight:800;color:#2f8a5b}
+/* faq */
+details{border-bottom:1px solid #e4e1f2;padding:18px 0}
+summary{cursor:pointer;font:700 18px Montserrat;color:var(--noche);list-style:none;position:relative;padding-right:30px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:-2px;font-size:24px;color:var(--luna2)}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:#4a5070;font-size:17px}
+/* final */
+.final{background:var(--crema)}
+footer{background:var(--noche3);color:#9ea4c9;font-size:14px;padding:34px 0;text-align:center}
+footer a{color:#c4c8e4}
+footer p+p{margin-top:8px}
+/* barra fija */
+.fija{position:fixed;left:0;right:0;bottom:0;background:rgba(29,37,66,.97);backdrop-filter:blur(6px);padding:12px 16px;display:flex;align-items:center;justify-content:center;gap:16px;z-index:50;box-shadow:0 -6px 20px rgba(0,0,0,.2)}
+.fija span{color:#fff;font:700 15px Montserrat}
+.fija span s{color:#9ea4c9;font-weight:600;margin-left:4px}
+.fija .btn{padding:12px 22px;font-size:16px;box-shadow:0 4px 0 var(--luna2)}
+@media(max-width:860px){
+ body{font-size:17px}
+ section{padding:52px 0}
+ h2{font-size:27px}
+ .hero{padding:36px 0 52px}
+ .hero .wrap,.dato .wrap,.luna-sec .wrap,.garantia .wrap{grid-template-columns:1fr;gap:28px}
+ .hero h1{font-size:34px}
+ .tel{width:240px}.pantalla{min-height:410px}
+ .grid3,.grid2,.pasos{grid-template-columns:1fr}
+ .lista-noches{grid-template-columns:1fr 1fr}
+ .num{font-size:66px}
+ .seguro ul{grid-template-columns:1fr}
+ .sello{margin:0 auto}
+ .garantia{text-align:center}
+ .caja{padding:22px}
+ .precio{font-size:40px}
+ .fija span{display:none}
+ .fija .btn{width:100%}
+}
+/* ===== v2 (2026-12-28): molde con fotos ===== */
+.cinta{background:var(--luna);color:var(--noche3);font:700 13.5px Montserrat;text-align:center;padding:9px 12px;letter-spacing:.01em}
+.cinta span{white-space:nowrap;margin:0 10px}
+.hero h1 .n{color:var(--luna)}
+.foto-hero{position:relative;max-width:420px;margin:0 auto}
+.foto-hero img.ph{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 24px 60px rgba(0,0,0,.45);aspect-ratio:4/5;object-fit:cover}
+.foto-hero .pdf{position:absolute;width:38%;height:auto;right:-6%;bottom:-6%;border-radius:8px;box-shadow:0 14px 34px rgba(0,0,0,.5);transform:rotate(4deg);border:3px solid #fff}
+.foto-hero .burbuja{position:absolute;left:-4%;top:7%;background:rgba(20,26,48,.92);border:1px solid rgba(232,176,75,.5);color:#fff;border-radius:16px;padding:10px 14px;font:700 13.5px/1.3 Montserrat;max-width:62%;box-shadow:0 10px 26px rgba(0,0,0,.35)}
+.foto-hero .burbuja b{display:block;color:var(--luna);font-size:11px;letter-spacing:.12em;margin-bottom:3px}
+.nota-foto{font-size:12.5px;color:#aab0d6;text-align:center;margin-top:20px}
+.dolores{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:30px}
+.dolor{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 8px 24px rgba(38,48,79,.08);border:1px solid #ece6d8}
+.dolor img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.dolor p{padding:14px 16px 16px;font:700 16px/1.35 Montserrat;color:var(--noche)}
+.logros{counter-reset:l;display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.logro{display:flex;gap:16px;align-items:flex-start;background:var(--lav);border-radius:18px;padding:20px}
+.logro:before{counter-increment:l;content:counter(l);flex:none;font:800 22px Montserrat;color:var(--noche3);background:var(--luna);width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.logro p{font-size:16.5px;color:#4a5070}
+.adentro{background:var(--noche);color:#fff}
+.adentro h2{color:#fff}.adentro .lead{color:#dfe2f3}
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:30px}
+.pag{margin:0}
+.pag img{display:block;width:100%;height:auto;border-radius:10px;box-shadow:0 14px 34px rgba(0,0,0,.4);background:#fff}
+.pag figcaption{font:700 14.5px/1.3 Montserrat;color:#fff;margin-top:12px}
+.pag figcaption i{display:block;font:400 14px 'Source Sans 3',sans-serif;color:#c4c8e4;font-style:normal;margin-top:3px}
+.foto-lado{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.foto-lado img{display:block;width:100%;border-radius:22px;box-shadow:0 18px 44px rgba(38,48,79,.22);aspect-ratio:4/5;object-fit:cover}
+.mock{position:relative;height:300px;max-width:520px;margin:0 auto 6px}
+.mock img{position:absolute;border-radius:8px;box-shadow:0 16px 36px rgba(0,0,0,.45);border:3px solid #fff;width:150px;height:auto}
+.mock .m1{left:4%;top:30px;transform:rotate(-8deg)}
+.mock .m2{left:24%;top:6px;transform:rotate(-2deg);z-index:2}
+.mock .m3{left:46%;top:14px;transform:rotate(5deg);z-index:3}
+.mock .m4{left:66%;top:40px;transform:rotate(10deg);z-index:1}
+.precio{white-space:nowrap}.precio s{font-size:24px;color:#a0a4b8;font-weight:700;margin-left:8px}
+.recibes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px;counter-reset:r}
+.recibe{border:2px dashed var(--lav2);border-radius:18px;padding:20px;text-align:center}
+.recibe b{display:block;font:800 28px Montserrat;color:var(--luna2)}
+.recibe p{font-size:16px;color:#4a5070;margin-top:4px}
+.seguro .foto-lado img{aspect-ratio:auto}
+.final{position:relative;background:linear-gradient(rgba(29,37,66,.72),rgba(29,37,66,.88)),url('https://www.starktechedu.com/img/suenochiquito/mama-duerme-cama.jpg') center/cover;color:#fff}
+.final h2{color:#fff}.final .lead{color:#e6e8f6}
+@media(max-width:860px){
+ .cinta{font-size:12px}.cinta span{margin:0 6px;display:inline-block}
+ .foto-hero{max-width:320px}
+ .dolores{grid-template-columns:1fr 1fr;gap:12px}
+ .dolor p{font-size:14.5px;padding:10px 12px 12px}
+ .logros,.foto-lado,.recibes{grid-template-columns:1fr}
+ .galeria{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding-bottom:10px}
+ .pag{flex:0 0 62%;scroll-snap-align:start}
+ .precio{font-size:34px}.precio s{font-size:19px}
+ .mock{height:230px}.mock img{width:112px}
+ .foto-lado .orden2{order:2}
+}
+</style>
+</head>
+<body>
+
+<div class="cinta"><span>⚡ Descarga inmediata</span><span>🛡️ Garantía de las 7 Noches</span><span>🎁 4 bonos incluidos</span></div>
+
+<!-- 1. HERO -->
+<header class="hero">
+  <span class="estrella" style="left:8%;top:12%"></span><span class="estrella" style="left:22%;top:30%"></span><span class="estrella" style="left:46%;top:8%"></span><span class="estrella" style="left:63%;top:22%"></span><span class="estrella" style="left:88%;top:10%"></span><span class="estrella" style="left:93%;top:58%"></span><span class="estrella" style="left:4%;top:76%"></span>
+  <div class="wrap">
+    <div>
+      <span class="kicker">Para bebés de 4 a 24 meses</span>
+      <h1><span class="n">7 noches</span> para que tu bebé se despierte menos y <em>tú vuelvas a dormir en tu cama.</em></h1>
+      <p class="lead">Un plan hecho para la edad de tu bebé, <b>sin dejarlo llorar solo</b>. Cada noche escuchas un audio de <b>5 minutos</b> y sabes qué hacer.</p>
+      <a class="btn" href="https://suenochiquito.starktechedu.com/checkout">Quiero mi plan · US$ 27<small>Empiezas esta misma noche</small></a>
+      <p class="debajo">Pago único · Acceso inmediato · Garantía de las 7 Noches</p>
+    </div>
+    <div>
+      <div class="foto-hero">
+        <img class="ph" src="https://www.starktechedu.com/img/suenochiquito/papa-audio-cuna.jpg" alt="Papá con audífonos junto a la cuna mientras el bebé duerme boca arriba" width="720" height="1080">
+        <div class="burbuja"><b>NOCHE 3 DE 7 · 5 MIN</b>"Tu silla pegada a la cuna. Tu voz y tu mano."</div>
+        <img class="pdf" src="https://www.starktechedu.com/img/suenochiquito/pag-portada-plan.jpg" alt="Portada del plan de 6 a 9 meses" width="560" height="794">
+      </div>
+      <p class="nota-foto">Imagen ilustrativa.</p>
+    </div>
+  </div>
+</header>
+
+<!-- 2. PARA TI SI -->
+<section class="escena">
+  <div class="wrap">
+    <div class="centro angosto" style="margin:0 auto">
+      <span class="tag">Esto es para ti si…</span>
+      <h2>Ya no recuerdas la última noche que dormiste de corrido.</h2>
+    </div>
+    <div class="dolores">
+      <div class="dolor"><img src="https://www.starktechedu.com/img/suenochiquito/mama-brazos.jpg" alt="Mamá meciendo a su bebé de noche"><p>Solo se duerme en tus brazos, con el pecho o el biberón.</p></div>
+      <div class="dolor"><img src="https://www.starktechedu.com/img/suenochiquito/mama-dormida-cuna.jpg" alt="Mamá dormida sentada al lado de la cuna"><p>Te quedas dormida sentada al lado de la cuna.</p></div>
+      <div class="dolor"><img src="https://www.starktechedu.com/img/suenochiquito/mama-cansada-celular.jpg" alt="Mamá cansada mirando el celular de madrugada"><p>A las 3 de la mañana buscas en el celular qué más probar.</p></div>
+      <div class="dolor"><img src="https://www.starktechedu.com/img/suenochiquito/bebe-despierto-noche.jpg" alt="Bebé despierto y riendo de madrugada en brazos de su mamá"><p>Se despierta a las 5 "para empezar el día".</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3. NO ES TU CULPA -->
+<section class="dato">
+  <div class="wrap">
+    <div class="num centro">1 de 2<small>bebés de 6 meses</small></div>
+    <div>
+      <h2>No estás haciendo nada mal.</h2>
+      <p>Casi <b>1 de cada 2 bebés de 6 meses se despierta al menos una vez entre la medianoche y las 6 de la mañana.</b> Despertarse es normal. Lo que cambia la noche es <b>cómo vuelve a dormirse</b>, y eso se puede aprender de otra manera, contigo al lado.</p>
+      <p class="fuente">Fuente: Southampton Women's Survey, revista <i>Sleep</i> (<a href="https://aasm.org/?p=6091" target="_blank" rel="noopener">resumen de la Academia Americana de Medicina del Sueño</a>).</p>
+    </div>
+  </div>
+</section>
+
+<!-- 4. VAS A -->
+<section>
+  <div class="wrap">
+    <div class="centro angosto" style="margin:0 auto">
+      <span class="tag">Con Tu Plan de Sueño</span>
+      <h2>En 7 noches vas a…</h2>
+    </div>
+    <div class="logros">
+      <div class="logro"><div><h3>Saber qué hacer cada noche</h3><p>Sin leer libros ni ver videos largos: 5 minutos de audio antes de la rutina.</p></div></div>
+      <div class="logro"><div><h3>Enseñarle a dormirse de otra forma</h3><p>Sin depender siempre del pecho, el biberón o tus brazos. Y sin dejarlo llorar solo.</p></div></div>
+      <div class="logro"><div><h3>Ver el avance con números</h3><p>Tu diario de 1 minuto por día te muestra lo que el cansancio no te deja ver.</p></div></div>
+      <div class="logro"><div><h3>Dejar de ser siempre tú</h3><p>Una hoja y un audio para tu pareja, para repartirse las noches.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 5. POR QUÉ ES DISTINTO -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="centro angosto" style="margin:0 auto">
+      <span class="tag">Por qué es distinto</span>
+      <h2>Si ya probaste de todo, no es tu bebé: era el plan.</h2>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="ico">📅</div><h3>Hecho para su edad</h3><p>4 a 6, 6 a 9, 9 a 12 o 12 a 24 meses. Un bebé de 5 meses y uno de 18 no tienen las mismas siestas.</p></div>
+      <div class="card"><div class="ico">🎧</div><h3>Para escuchar, no para estudiar</h3><p>Lo usas con el celular en la mano y tu bebé encima. A las 3 de la mañana nadie se pone a leer.</p></div>
+      <div class="card"><div class="ico">🤍</div><h3>Siempre contigo cerca</h3><p>Primero tu silla pegada a la cuna, después te alejas de a poco. Si llora fuerte, lo alzas y lo calmas.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. ADENTRO -->
+<section class="adentro">
+  <div class="wrap">
+    <div class="centro angosto" style="margin:0 auto">
+      <span class="tag" style="color:var(--luna)">Míralo por dentro</span>
+      <h2>Esto es lo que vas a abrir esta noche</h2>
+      <p class="lead">Letra grande, páginas cortas y todo en tu celular.</p>
+    </div>
+    <div class="galeria">
+      <figure class="pag"><img src="https://www.starktechedu.com/img/suenochiquito/pag-test.jpg" alt="Página del test de 2 minutos"><figcaption>El test de 2 minutos<i>6 preguntas: qué plan te toca y por dónde empezar.</i></figcaption></figure>
+      <figure class="pag"><img src="https://www.starktechedu.com/img/suenochiquito/pag-plan-dia.jpg" alt="Página del plan con un día modelo y la rutina"><figcaption>Tu plan por edad<i>Un día modelo, horarios y la rutina paso a paso.</i></figcaption></figure>
+      <figure class="pag"><img src="https://www.starktechedu.com/img/suenochiquito/pag-plan-noches.jpg" alt="Página con las 7 Noches Chiquitas"><figcaption>Las 7 Noches Chiquitas<i>Qué hacer cada noche, en pocas líneas.</i></figcaption></figure>
+      <figure class="pag"><img src="https://www.starktechedu.com/img/suenochiquito/pag-diario.jpg" alt="Página del Diario de las 7 Noches"><figcaption>El Diario de las 7 Noches<i>Para imprimir o llenar en el celular.</i></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 7. LAS 7 NOCHES -->
+<section class="noches">
+  <div class="wrap">
+    <div class="centro angosto" style="margin:0 auto">
+      <span class="tag">El método</span>
+      <h2>Las 7 Noches Chiquitas</h2>
+      <p class="lead">Poco a poco y siempre contigo cerca.</p>
+    </div>
+    <div class="lista-noches">
+      <div class="noche"><b>NOCHE 1</b><span>Preparar</span></div>
+      <div class="noche"><b>NOCHE 2</b><span>La hora justa</span></div>
+      <div class="noche"><b>NOCHE 3</b><span>Estoy aquí</span></div>
+      <div class="noche"><b>NOCHE 4</b><span>La respuesta de las 3 am</span></div>
+      <div class="noche"><b>NOCHE 5</b><span>Un pasito atrás</span></div>
+      <div class="noche"><b>NOCHE 6</b><span>Del día depende la noche</span></div>
+      <div class="noche"><b>NOCHE 7</b><span>Mira lo que lograron</span></div>
+    </div>
+    <p class="centro debajo" style="margin-top:22px">Cada noche se ajusta a la edad de tu bebé.</p>
+  </div>
+</section>
+
+<!-- 8. LUNA (quién lo hizo) -->
+<section class="luna-sec">
+  <div class="wrap">
+    <div class="avatar"></div>
+    <div>
+      <span class="tag">Quién te acompaña</span>
+      <h2>Conoce a Luna</h2>
+      <p>Te habla bajito, sin culpa y sin vueltas: qué hacer esta noche, qué puede pasar y cómo seguir si te trabas. Y si a las 3 de la mañana ya no puedes más, tienes <b>5 audios SOS de 2 minutos</b>.</p>
+      <p class="ia"><b>Luna es la guía de Sueño Chiquito, una marca de Starktech Academy. Su voz está creada con inteligencia artificial.</b> Los planes están basados en las recomendaciones de la Academia Americana de Pediatría y de la Academia Americana de Medicina del Sueño. Luna no es médica ni enfermera, y no reemplaza al pediatra de tu bebé.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. OFERTA -->
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div class="centro angosto" style="margin:0 auto">
+      <span class="tag" style="color:var(--luna)">Todo lo que recibes hoy</span>
+      <h2>Tu Plan de Sueño completo</h2>
+    </div>
+    <div class="mock">
+      <img class="m1" src="https://www.starktechedu.com/img/suenochiquito/pag-portada-test.jpg" alt="Portada del test">
+      <img class="m2" src="https://www.starktechedu.com/img/suenochiquito/pag-portada-plan.jpg" alt="Portada del plan por edad">
+      <img class="m3" src="https://www.starktechedu.com/img/suenochiquito/pag-seguro.jpg" alt="Guía de sueño seguro">
+      <img class="m4" src="https://www.starktechedu.com/img/suenochiquito/pag-siestas.jpg" alt="Calendario de siestas">
+    </div>
+    <div class="caja">
+      <div class="item"><div class="ic">🧩</div><div><b>El test "¿Cuál es tu plan?"</b><p>2 minutos para saber qué plan te toca.</p></div></div>
+      <div class="item"><div class="ic">📅</div><div><b>Tu plan para la edad de tu bebé</b><p>4 a 6 · 6 a 9 · 9 a 12 · 12 a 24 meses.</p></div></div>
+      <div class="item"><div class="ic">🎧</div><div><b>7 audios de 5 minutos, uno por noche</b><p>Con la voz de Luna.</p></div></div>
+      <div class="item"><div class="ic">📓</div><div><b>El Diario de las 7 Noches</b><p>Para imprimir o llenar en el celular.</p></div></div>
+      <div class="item"><div class="ic">🛏️</div><div><b>Sueño seguro en 1 página</b><p>Para pegar al lado de la cuna.</p></div></div>
+      <div class="item"><div class="ic">🆘</div><div><span class="bono">BONO 1</span><b>5 audios SOS para las 3 de la mañana</b></div></div>
+      <div class="item"><div class="ic">💛</div><div><span class="bono">BONO 2</span><b>"Que no siempre seas tú"</b><p>Hoja y audio para tu pareja.</p></div></div>
+      <div class="item"><div class="ic">🗓️</div><div><span class="bono">BONO 3</span><b>Calendario de siestas por edad</b></div></div>
+      <div class="item"><div class="ic">🔁</div><div><span class="bono">BONO 4</span><b>"Cuando vuelve a despertarse"</b><p>Qué hacer con las "regresiones".</p></div></div>
+      <div class="total">
+        <div class="antes">9 partes · 7 audios · 5 audios SOS · 4 bonos</div>
+        <div class="precio">Hoy: US$ 27<s>US$ 37</s></div>
+        <div class="hasta">Precio de lanzamiento hasta el 26 de enero de 2027. Después pasa a US$ 37.</div>
+      </div>
+      <a class="btn" href="https://suenochiquito.starktechedu.com/checkout">Quiero mi plan · US$ 27<small>Acceso inmediato a todo</small></a>
+      <p class="pagos">Pago único, en tu moneda. Tarjeta, OXXO o transferencia (según tu país).</p>
+    </div>
+  </div>
+</section>
+
+<!-- 10. GARANTÍA -->
+<section class="garantia">
+  <div class="wrap angosto">
+    <div class="sello"><b>7</b><span>NOCHES<br>GARANTÍA</span></div>
+    <div>
+      <h2>La Garantía de las 7 Noches</h2>
+      <p>Haz las 7 noches y llena el diario. Si no ves <b>menos despertares ni tramos más largos de sueño</b>, escríbenos dentro de los <b>14 días</b> desde tu compra con una foto de tu diario: <b>te devolvemos el 100% y te quedas con todo.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 11. CÓMO LO RECIBES -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2 class="centro">Cómo lo recibes</h2>
+    <div class="recibes">
+      <div class="recibe"><b>1</b><p>Pagas con tarjeta, OXXO o transferencia.</p></div>
+      <div class="recibe"><b>2</b><p>Te llega el acceso a tu correo al instante.</p></div>
+      <div class="recibe"><b>3</b><p>Haces el test y esta noche empiezas la Noche 1.</p></div>
+    </div>
+    <p class="centro debajo">Con OXXO, el acceso llega cuando se acredita el pago.</p>
+  </div>
+</section>
+
+<!-- 12. SUEÑO SEGURO -->
+<section class="seguro">
+  <div class="wrap foto-lado">
+    <img class="orden2" src="https://www.starktechedu.com/img/suenochiquito/cuna-segura.jpg" alt="Bebé durmiendo boca arriba en una cuna vacía">
+    <div>
+      <span class="tag">Primero, lo seguro</span>
+      <h2>Antes de cambiar cómo se duerme, revisamos dónde duerme.</h2>
+      <p>Tu plan incluye una guía de 1 página con las recomendaciones de la Academia Americana de Pediatría (2022):</p>
+      <ul>
+        <li>Siempre boca arriba, también en las siestas.</li>
+        <li>Superficie firme y plana.</li>
+        <li>Cuna vacía: sin almohadas ni peluches.</li>
+        <li>Compartir el cuarto, no la cama.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 13. NO ES PARA TI -->
+<section>
+  <div class="wrap angosto">
+    <div class="card no"><h3>❌ No es para ti si…</h3><p>• Tu bebé tiene menos de 4 meses: a esa edad despertarse de noche es lo esperable.<br>• Buscas un método de "dejarlo llorar".<br>• Tu bebé tiene un problema de salud: primero, su pediatra.</p></div>
+  </div>
+</section>
+
+<!-- 14. PREGUNTAS -->
+<section style="padding-top:0">
+  <div class="wrap angosto">
+    <h2 class="centro">Preguntas frecuentes</h2>
+    <details><summary>¿Tengo que dejarlo llorar?</summary><p>No. Estás a su lado: primero con tu silla pegada a la cuna y después te vas alejando de a poco. Si llora fuerte, lo alzas, lo calmas y vuelves a acostarlo.</p></details>
+    <details><summary>¿Cuánto tiempo me toma por día?</summary><p>5 minutos de audio cada noche y 1 minuto de diario cada mañana. El plan por edad se lee una sola vez, en unos 15 minutos.</p></details>
+    <details><summary>¿Sirve si le doy pecho?</summary><p>Sí. No tienes que dejar la lactancia. El cambio es que la leche vaya al principio de la rutina. Las tomas de noche las decides con su pediatra.</p></details>
+    <details><summary>¿Y si mi bebé tiene 18 meses?</summary><p>Hay un plan para cada edad: 4 a 6, 6 a 9, 9 a 12 y 12 a 24 meses.</p></details>
+    <details><summary>¿En cuánto tiempo voy a ver cambios?</summary><p>Cada bebé es distinto: algunos cambian en pocas noches y otros necesitan más tiempo. El diario te muestra el avance con números. Y si después de las 7 noches no ves menos despertares ni tramos más largos, tienes la Garantía de las 7 Noches.</p></details>
+    <details><summary>¿Quién es Luna?</summary><p>La guía de Sueño Chiquito. Su voz está creada con inteligencia artificial. No es médica ni enfermera.</p></details>
+    <details><summary>¿Reemplaza al pediatra?</summary><p>No. Es un plan educativo de hábitos de sueño. Si tu bebé ronca fuerte, tiene fiebre, no aumenta de peso o algo te preocupa, consulta a su pediatra.</p></details>
+  </div>
+</section>
+
+<!-- 15. CIERRE -->
+<section class="final">
+  <div class="wrap angosto centro">
+    <h2>Esta noche puede ser la Noche 1.</h2>
+    <p class="lead">Haz el test, abre tu plan y escucha a Luna 5 minutos.</p>
+    <p style="margin-top:24px"><a class="btn" href="https://suenochiquito.starktechedu.com/checkout">Quiero mi plan · US$ 27<small>Con la Garantía de las 7 Noches</small></a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><b style="color:#fff">Sueño Chiquito</b> · Tu Plan de Sueño · una marca de Starktech Academy</p>
+    <p>Sueño Chiquito ofrece contenido educativo general sobre hábitos de sueño. No reemplaza la consulta con el pediatra de tu bebé. Imágenes ilustrativas.</p>
+    <p>¿Dudas? Escríbenos a <a href="mailto:contacto@starktechedu.com">contacto@starktechedu.com</a> · <a href="https://suenochiquito.starktechedu.com/privacidad">Privacidad</a> · <a href="https://suenochiquito.starktechedu.com/terminos">Términos</a></p>
+    <p style="font-size:12.5px">Este sitio no forma parte de Facebook ni de Meta Platforms, Inc.</p>
+  </div>
+</footer>
+
+<div class="fija"><span>Tu Plan de Sueño · US$ 27 <s>US$ 37</s></span><a class="btn" href="https://suenochiquito.starktechedu.com/checkout">Quiero mi plan</a></div>
+
+
+<!-- Página en mx.starktechedu.com/suenochiquito (tienda Starktech). El cobro es en la tienda Sueño Chiquito: los botones llevan ahí con los UTM y el fbclid. -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1828166601813851');
+fbq('trackSingle','1828166601813851','PageView');
+document.addEventListener('DOMContentLoaded',function(){
+  var q=location.search;
+  document.querySelectorAll('a[href^="https://suenochiquito.starktechedu.com/checkout"]').forEach(function(a){
+    if(q) a.href=a.href.split('?')[0]+q;
+  });
+});
+</script>
+</body>
+</html>
