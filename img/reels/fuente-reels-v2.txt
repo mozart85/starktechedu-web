@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels en 1 Hora · Crea reels para tu negocio con IA en 7 días</title>
+<meta name="description" content="Curso online de 7 días para emprendedores y negocios de México: convierte tus productos en reels con IA, hasta 5 por semana en una hora, sin editor. US$27, pago único.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<!--
+  BORRADOR v2 · 2026-12-28 · NO PUBLICAR hasta que Mati lo apruebe.
+  Cambiar fácil:
+    - Imágenes: carpeta https://www.starktechedu.com/img/reels/ (al publicar → https://www.starktechedu.com/img/reels/)
+    - Precio: buscar "US$ 27"
+    - Pago: buscar CHECKOUT (https://reels-en-1-hora.impultienda.ar/checkout)
+  Regla: ningún botón cobra antes del bloque 6 (los de arriba bajan a #oferta).
+-->
+<style>
+:root{--noche:#101728;--noche2:#182238;--blanco:#F8F7F2;--verde:#D5FF59;--gris:#A9B0C2;--tinta:#101728}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;font-size:17px;line-height:1.55;color:var(--blanco);background:var(--noche);-webkit-font-smoothing:antialiased;padding-bottom:78px}
+img,video{max-width:100%;display:block}
+h1,h2,h3,.big{font-family:"Space Grotesk",Manrope,sans-serif;font-weight:700;line-height:1.02;letter-spacing:-.02em}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+section{padding:64px 0}
+.claro{background:var(--blanco);color:var(--tinta)}
+.claro .gris{color:#4A5168}
+.alt{background:var(--noche2)}
+.v{color:var(--verde)}
+.claro .v{background:var(--tinta);color:var(--verde);padding:0 .18em;border-radius:6px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.claro h2{line-height:1.12}
+.gris{color:var(--gris)}
+.kick{display:inline-block;font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;border:2px solid currentColor;border-radius:999px;padding:6px 14px;margin-bottom:18px}
+h2{font-size:clamp(34px,8.5vw,64px);margin-bottom:18px}
+h2.mid{font-size:clamp(30px,7vw,52px)}
+.lead{font-size:19px;max-width:640px}
+.btn{display:block;width:100%;max-width:520px;margin:28px auto 0;text-align:center;background:var(--verde);color:var(--tinta);font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:20px;letter-spacing:.01em;text-decoration:none;padding:20px 22px;border-radius:14px;box-shadow:0 8px 0 #9fc23a;transition:transform .1s}
+.btn:active{transform:translateY(4px);box-shadow:0 4px 0 #9fc23a}
+.btn small{display:block;font-family:Manrope,sans-serif;font-weight:600;font-size:13px;opacity:.75;margin-top:4px}
+.fine{text-align:center;font-size:14px;margin-top:14px}
+/* 1 HERO */
+.hero{padding:22px 0 56px;overflow:hidden}
+.top{display:flex;align-items:center;gap:10px;font-weight:800;font-size:15px;margin-bottom:26px}
+.top .logo{width:30px;height:30px;border-radius:8px;background:var(--verde);color:var(--tinta);display:grid;place-items:center;font-family:"Space Grotesk";font-size:18px}
+.grito{display:inline-block;background:var(--verde);color:var(--tinta);font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:clamp(13px,3.6vw,20px);letter-spacing:.02em;padding:8px 12px;transform:rotate(-1.5deg);margin-bottom:22px}
+.hero h1{font-size:clamp(40px,10.5vw,68px)}
+.hero .sub{font-size:19px;margin-top:18px;max-width:600px;color:#DCDFE8}
+.datos{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.datos span{font-weight:600;font-size:14px;border:1px solid #33405e;border-radius:999px;padding:7px 12px}
+.escena{position:relative;height:340px;margin-top:22px}
+.tel{position:absolute;width:172px;border-radius:30px;border:7px solid #05080f;background:#05080f;box-shadow:0 30px 60px rgba(0,0,0,.55);overflow:hidden}
+.tel img{border-radius:22px;aspect-ratio:9/16;object-fit:cover;width:100%}
+.tel.a{left:50%;margin-left:-30px;top:0;transform:rotate(4deg);z-index:3}
+.pdf{position:absolute;width:128px;border-radius:6px;box-shadow:0 18px 40px rgba(0,0,0,.5)}
+.pdf.p1{left:50%;margin-left:-150px;top:56px;transform:rotate(-8deg);z-index:2}
+.pdf.p2{left:50%;margin-left:-128px;top:120px;transform:rotate(-2deg);z-index:1;opacity:.95}
+.sello{position:absolute;right:50%;margin-right:-170px;bottom:0;z-index:4;background:var(--blanco);color:var(--tinta);font-family:"Space Grotesk";font-weight:700;font-size:15px;line-height:1.1;padding:10px 12px;border-radius:12px;transform:rotate(-4deg);box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.sello b{color:#2f8a00}
+/* 2 DOLORES */
+.dolores{list-style:none;display:grid;gap:12px;margin-top:28px}
+.dolores li{background:#fff;border:2px solid var(--tinta);border-radius:14px;padding:16px 18px 16px 54px;position:relative;font-weight:600;font-size:18px;line-height:1.35;box-shadow:5px 5px 0 var(--tinta)}
+.dolores li:before{content:"✕";position:absolute;left:16px;top:13px;width:26px;height:26px;border-radius:50%;background:var(--tinta);color:var(--verde);display:grid;place-items:center;font-size:14px;font-weight:800}
+.cierre2{margin-top:34px;font-family:"Space Grotesk";font-weight:700;font-size:clamp(26px,6.4vw,42px);line-height:1.1}
+/* 3 DIAS */
+.dias{display:grid;gap:14px;margin-top:30px}
+.dia{display:grid;grid-template-columns:86px 1fr;gap:16px;align-items:center;background:var(--noche2);border-radius:18px;padding:16px;border:1px solid #2a3552}
+.dia .n{font-family:"Space Grotesk";font-weight:700;color:var(--tinta);background:var(--verde);border-radius:14px;text-align:center;padding:10px 0;line-height:1}
+.dia .n small{display:block;font-size:12px;letter-spacing:.1em}
+.dia .n b{font-size:40px}
+.dia h3{font-size:22px;margin-bottom:4px}
+.dia p{color:var(--gris);font-size:15px}
+.dia img{grid-column:1/-1;border-radius:12px;margin-top:4px}
+/* 4 PRUEBA */
+.ad{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:26px}
+.ad figure{position:relative}
+.ad img,.ad video{border-radius:18px;width:100%;aspect-ratio:9/16;object-fit:cover;background:#000}
+.ad figcaption{position:absolute;top:10px;left:10px;font-family:"Space Grotesk";font-weight:700;font-size:13px;letter-spacing:.08em;padding:5px 10px;border-radius:8px;background:#fff;color:var(--tinta)}
+.ad .des figcaption{background:var(--verde)}
+.dato34{margin-top:18px;font-family:"Space Grotesk";font-weight:700;font-size:clamp(24px,6vw,36px)}
+.vid{margin-top:26px;border-radius:18px;overflow:hidden;max-width:520px;margin-left:auto;margin-right:auto}
+.exps{display:grid;gap:14px;margin-top:34px}
+.exps img{border-radius:16px;width:100%;aspect-ratio:3/2;object-fit:cover}
+.aviso{font-size:13px;margin-top:12px}
+/* POR DENTRO */
+.carril{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 14px;margin-top:22px}
+.carril figure{flex:0 0 78%;max-width:340px;scroll-snap-align:start}
+.carril img{border-radius:12px;width:100%;aspect-ratio:16/9;object-fit:cover;border:1px solid #2a3552}
+.carril figcaption{font-size:14px;font-weight:600;margin-top:8px;color:var(--gris)}
+.carril.pdfs figure{flex-basis:44%;max-width:200px}
+.carril.pdfs img{aspect-ratio:546/774}
+/* 5 BONOS */
+.bonos{display:grid;gap:16px;margin-top:28px}
+.bono{display:grid;grid-template-columns:110px 1fr;gap:16px;align-items:center;background:#fff;border:2px solid var(--tinta);border-radius:18px;padding:14px;box-shadow:6px 6px 0 var(--tinta)}
+.bono img{border-radius:6px;box-shadow:0 8px 18px rgba(16,23,40,.25);transform:rotate(-3deg)}
+.bono .t{font-family:"Space Grotesk";font-weight:700;font-size:13px;letter-spacing:.12em;color:#4A5168}
+.bono h3{font-size:22px;margin:2px 0 6px}
+.bono p{font-size:15px;color:#2b3247}
+/* 6 OFERTA */
+.oferta{background:var(--verde);color:var(--tinta)}
+.caja{background:var(--noche);color:var(--blanco);border-radius:26px;padding:28px 20px;max-width:620px;margin:0 auto;box-shadow:0 30px 60px rgba(16,23,40,.35)}
+.caja h2{font-size:clamp(30px,7vw,46px);text-align:center}
+.stack{position:relative;height:200px;margin:12px auto 18px;max-width:340px}
+.stack img{position:absolute;width:118px;border-radius:6px;box-shadow:0 14px 30px rgba(0,0,0,.5)}
+.incl{list-style:none;display:grid;gap:10px;margin:10px 0 0}
+.incl li{display:flex;gap:12px;align-items:flex-start;font-weight:600;border-bottom:1px solid #26314d;padding-bottom:10px}
+.incl li:before{content:"✓";flex:0 0 26px;height:26px;border-radius:50%;background:var(--verde);color:var(--tinta);display:grid;place-items:center;font-weight:800;font-size:14px}
+.incl li span{font-weight:400;color:var(--gris);font-size:14px;display:block}
+.precio{text-align:center;margin-top:24px}
+.precio .big{font-size:clamp(76px,22vw,120px);color:var(--verde);line-height:.9}
+.precio p{font-weight:600}
+.antes{margin-top:22px;background:#1d2840;border:1px dashed #4a5a82;border-radius:14px;padding:14px 16px;font-size:15px}
+.antes b{color:var(--verde)}
+.trust{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 16px;margin-top:16px;font-size:14px;font-weight:600;color:var(--gris)}
+/* 7 GARANTIA */
+.gar{display:grid;gap:22px;align-items:center}
+.gsello{width:170px;height:170px;border-radius:50%;background:var(--tinta);color:var(--verde);display:grid;place-items:center;text-align:center;font-family:"Space Grotesk";font-weight:700;line-height:1;margin:0 auto;border:6px dashed var(--verde);outline:6px solid var(--tinta)}
+.gsello b{font-size:64px;display:block}
+.pasos{list-style:none;counter-reset:p;display:grid;gap:10px;margin-top:16px}
+.pasos li{counter-increment:p;padding-left:44px;position:relative;font-weight:600}
+.pasos li:before{content:counter(p);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--tinta);color:var(--verde);display:grid;place-items:center;font-family:"Space Grotesk"}
+/* 8 FAQ */
+details{border-bottom:1px solid #2a3552;padding:18px 0}
+summary{cursor:pointer;list-style:none;font-family:"Space Grotesk";font-weight:700;font-size:20px;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--verde);font-size:28px;line-height:.8}
+details[open] summary:after{content:"–"}
+details p{margin-top:10px;color:#D3D7E2}
+/* 9 CIERRE */
+.cierre{text-align:center;background:var(--verde);color:var(--tinta)}
+.cierre h2{font-size:clamp(36px,9vw,70px)}
+.cierre .btn{background:var(--tinta);color:var(--verde);box-shadow:0 8px 0 #000}
+footer{padding:34px 0 20px;font-size:13px;color:var(--gris);text-align:center}
+footer a{color:var(--gris)}
+/* barra fija */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(16,23,40,.96);backdrop-filter:blur(8px);border-top:1px solid #2a3552;padding:10px 14px;display:flex;align-items:center;gap:12px}
+.barra div{font-size:13px;line-height:1.2;flex:1}
+.barra b{font-family:"Space Grotesk";font-size:17px;color:var(--verde)}
+.barra a{background:var(--verde);color:var(--tinta);font-family:"Space Grotesk";font-weight:700;text-decoration:none;padding:13px 16px;border-radius:10px;font-size:15px;white-space:nowrap}
+@media(min-width:860px){
+  section{padding:96px 0}
+  .hero .grid{display:grid;grid-template-columns:1.15fr .85fr;grid-template-areas:"t1 esc" "t2 esc";column-gap:30px;align-items:center}
+  .t1{grid-area:t1}.t2{grid-area:t2}.escena{grid-area:esc}
+  .escena{height:520px;margin-top:0}
+  .tel{width:240px}
+  .pdf{width:170px}
+  .pdf.p1{margin-left:-190px;top:80px}.pdf.p2{margin-left:-160px;top:170px}
+  .sello{margin-right:-215px;bottom:40px}
+  .dolores{grid-template-columns:1fr 1fr}
+  .dias{grid-template-columns:1fr 1fr}
+  .exps{grid-template-columns:1fr 1fr}
+  .ad{max-width:640px}
+  .bonos{grid-template-columns:repeat(3,1fr)}
+  .bono{grid-template-columns:1fr;text-align:left}
+  .bono img{width:130px}
+  .gar{grid-template-columns:220px 1fr}
+  .carril figure{flex-basis:32%}
+  .carril.pdfs figure{flex-basis:18%}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 1. PROMESA ===== -->
+<header class="hero">
+  <div class="wrap">
+    <div class="top"><span class="logo">S</span> Starktech Academy</div>
+    <div class="grid">
+      <div class="t1">
+        <div class="grito">TU PRODUCTO NO SE VENDE SI NADIE LO VE</div>
+        <h1>En 7 días, aprende a crear <span class="v">REELS</span> que hagan destacar tu negocio con IA</h1>
+      </div>
+      <div class="escena" aria-label="El curso: guías en PDF y un reel editado con IA en el celular">
+        <img class="pdf p1" src="https://www.starktechedu.com/img/reels/1-p1.jpg" alt="El Editor de Bolsillo, guía en PDF" fetchpriority="high">
+        <img class="pdf p2" src="https://www.starktechedu.com/img/reels/0-p1.jpg" alt="Empieza aquí, guía del reto">
+        <div class="tel a"><img src="https://www.starktechedu.com/img/reels/reel-editado.jpg" alt="Reel real editado por la IA, con subtítulos grandes" fetchpriority="high"></div>
+        <div class="sello">Reel real<br><b>editado con 1 prompt</b></div>
+      </div>
+      <div class="t2">
+        <p class="sub">Convierte tus productos en videos atractivos, con una rutina diseñada para crear <b>hasta 5 reels por semana en una hora</b>, sin depender de un editor.</p>
+        <div class="datos"><span>Curso online · 7 clases cortas</span><span>Grabas con tu celular</span><span>Editas con Claude o ChatGPT</span></div>
+        <a class="btn" href="#oferta">QUIERO CREAR REELS PARA VENDER<small>Mira qué incluye y el precio ↓</small></a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 2. IDENTIFICACIÓN ===== -->
+<section class="claro">
+  <div class="wrap">
+    <span class="kick">Para negocios, no para influencers</span>
+    <h2>TU COMPETENCIA PUBLICA. <span class="v">¿Y TÚ?</span></h2>
+    <ul class="dolores">
+      <li>Grabas videos de tus productos y nunca los editas: se quedan en el celular.</li>
+      <li>Tienes un producto bueno, pero no logras mostrarlo como se merece.</li>
+      <li>Pagarle a un editor cada semana te sale caro.</li>
+      <li>Entre pedidos y clientes, no te queda tiempo para publicar.</li>
+      <li>No quieres mostrar tu cara, y crees que sin eso no hay reel.</li>
+    </ul>
+    <p class="cierre2">No necesitas convertirte en influencer. <span class="v">Necesitas un sistema</span> para mostrar tu negocio.</p>
+    <a class="btn" href="#oferta" style="background:var(--tinta);color:var(--verde);box-shadow:0 8px 0 #000">QUIERO CREAR REELS PARA VENDER</a>
+  </div>
+</section>
+
+<!-- ===== 3. TRANSFORMACIÓN ===== -->
+<section>
+  <div class="wrap">
+    <span class="kick v">Una clase corta por día</span>
+    <h2>De videos olvidados a <span class="v">tu rutina semanal</span>, en 7 días</h2>
+    <div class="dias">
+      <div class="dia"><div class="n"><small>DÍA</small><b>1</b></div><div><h3>Editas el primer reel de tu negocio</h3><p>Subes el video, pegas el prompt y la IA corta silencios y pone subtítulos.</p></div></div>
+      <div class="dia"><div class="n"><small>DÍA</small><b>3</b></div><div><h3>Guardas tu editor IA con tu estilo de marca</h3><p>Tus colores y tu tipo de subtítulo. Desde ahí escribes una palabra: "edita".</p></div><img src="https://www.starktechedu.com/img/reels/D3-02.jpg" alt="Clase día 3: estilos de subtítulos" loading="lazy"></div>
+      <div class="dia"><div class="n"><small>DÍA</small><b>4</b></div><div><h3>Dominas los primeros 3 segundos</h3><p>El arranque que hace que alguien se quede a ver tu producto.</p></div></div>
+      <div class="dia"><div class="n"><small>DÍA</small><b>5</b></div><div><h3>Creas reels de tus productos sin salir en cámara</h3><p>Con tus manos, tu producto o tu local: la IA arma la historia.</p></div><img src="https://www.starktechedu.com/img/reels/D5-02.jpg" alt="Clase día 5: reels sin salir en cámara" loading="lazy"></div>
+      <div class="dia"><div class="n"><small>DÍA</small><b>7</b></div><div><h3>Organizas tu producción semanal</h3><p>Grabar, editar y programar hasta 5 reels en una hora por semana.</p></div><img src="https://www.starktechedu.com/img/reels/D7-02.jpg" alt="Clase día 7: la hora por semana" loading="lazy"></div>
+    </div>
+    <a class="btn" href="#oferta">QUIERO CREAR REELS PARA VENDER</a>
+  </div>
+</section>
+
+<!-- ===== 4. PRUEBA ===== -->
+<section class="claro">
+  <div class="wrap">
+    <span class="kick">Prueba real</span>
+    <h2 class="mid">Mismo video. <span class="v">Un prompt</span> de diferencia.</h2>
+    <p class="lead gris">Grabado con el celular y editado con el prompt del día 1.</p>
+    <div class="ad">
+      <figure><img src="https://www.starktechedu.com/img/reels/reel-crudo.jpg" alt="Video crudo grabado con el celular" loading="lazy"><figcaption>ANTES</figcaption></figure>
+      <figure class="des"><img src="https://www.starktechedu.com/img/reels/reel-editado.jpg" alt="El mismo video editado por la IA" loading="lazy"><figcaption>DESPUÉS</figcaption></figure>
+    </div>
+    <p class="dato34">De 34 a 18 segundos: sin silencios, sin frases repetidas y con subtítulos grandes.</p>
+    <div class="vid"><video src="https://cdn.impultienda.ar/store-resources/bfa946e3-a025-4b84-9cbf-bac79a28c7b0/1798465650933_antes-despues.mp4" controls playsinline preload="none" poster="https://www.starktechedu.com/img/reels/antes-despues.jpg"></video></div>
+
+    <h2 class="mid" style="margin-top:56px">¿Te ves en alguna de estas?</h2>
+    <div class="exps">
+      <img src="https://www.starktechedu.com/img/reels/exp1.webp" alt="Experiencia ilustrativa: entre preparar pedidos y atender clientes no encontraba tiempo para los reels" loading="lazy">
+      <img src="https://www.starktechedu.com/img/reels/exp2.webp" alt="Experiencia ilustrativa: grababa mis productos y los videos quedaban olvidados en el celular" loading="lazy">
+      <img src="https://www.starktechedu.com/img/reels/exp3.webp" alt="Experiencia ilustrativa: pensaba que tenía que ser influencer para vender en redes" loading="lazy">
+      <img src="https://www.starktechedu.com/img/reels/exp4.webp" alt="Experiencia ilustrativa: me pasaba horas cortando silencios y agregando subtítulos" loading="lazy">
+    </div>
+    <!-- TESTIMONIOS REALES: sumar aquí capturas de compradores, solo con su permiso. -->
+  </div>
+</section>
+
+<!-- ===== POR DENTRO ===== -->
+<section class="alt">
+  <div class="wrap">
+    <span class="kick v">Así es por dentro</span>
+    <h2 class="mid">7 clases cortas en video</h2>
+    <div class="carril" aria-label="Clases del curso, desliza">
+      <figure><img src="https://www.starktechedu.com/img/reels/clase1.jpg" alt="Clase día 1" loading="lazy"><figcaption>Día 1 · Tu primer reel en 15 minutos</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/clase2.jpg" alt="Clase día 2" loading="lazy"><figcaption>Día 2 · Graba para que la IA lo deje perfecto</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/clase3.jpg" alt="Clase día 3" loading="lazy"><figcaption>Día 3 · Tu editor guardado</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/clase4.jpg" alt="Clase día 4" loading="lazy"><figcaption>Día 4 · Los primeros 3 segundos</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/clase5.jpg" alt="Clase día 5" loading="lazy"><figcaption>Día 5 · Reels sin salir en cámara</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/clase6.jpg" alt="Clase día 6" loading="lazy"><figcaption>Día 6 · Varios reels a la vez</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/clase7.jpg" alt="Clase día 7" loading="lazy"><figcaption>Día 7 · Tu hora por semana</figcaption></figure>
+    </div>
+    <h2 class="mid" style="margin-top:34px">Y los prompts, listos para copiar</h2>
+    <div class="carril pdfs">
+      <figure><img src="https://www.starktechedu.com/img/reels/1-p3.jpg" alt="El Editor de Bolsillo por dentro" loading="lazy"><figcaption>El Editor de Bolsillo</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/0-p3.jpg" alt="Empieza aquí por dentro" loading="lazy"><figcaption>Empieza aquí</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/3-p3.jpg" alt="Bono Si te trabas por dentro" loading="lazy"><figcaption>Si te trabas</figcaption></figure>
+      <figure><img src="https://www.starktechedu.com/img/reels/2-p3.jpg" alt="Bono Del celular a la compu por dentro" loading="lazy"><figcaption>Del celular a la compu</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. BONOS ===== -->
+<section class="claro">
+  <div class="wrap">
+    <span class="kick">Incluidos</span>
+    <h2>3 bonos para que <span class="v">nada te frene</span></h2>
+    <div class="bonos">
+      <div class="bono"><img src="https://www.starktechedu.com/img/reels/2-p1.jpg" alt="Bono 1, portada" loading="lazy"><div><div class="t">BONO 1</div><h3>Del celular a la compu</h3><p>Pasa y achica tus videos sin instalar nada, aunque pesen mucho.</p></div></div>
+      <div class="bono"><img src="https://www.starktechedu.com/img/reels/3-p1.jpg" alt="Bono 2, portada" loading="lazy"><div><div class="t">BONO 2</div><h3>Si te trabas</h3><p>Los errores más comunes de la IA y qué escribirle para arreglarlos.</p></div></div>
+      <div class="bono"><img src="https://www.starktechedu.com/img/reels/4-p1.jpg" alt="Bono 3, portada" loading="lazy"><div><div class="t">BONO 3</div><h3>¿Claude o ChatGPT?</h3><p>Cuál te conviene y cómo rendir los límites de tu plan.</p></div></div>
+    </div>
+    <a class="btn" href="#oferta" style="background:var(--tinta);color:var(--verde);box-shadow:0 8px 0 #000">QUIERO CREAR REELS PARA VENDER</a>
+  </div>
+</section>
+
+<!-- ===== 6. OFERTA ===== -->
+<section class="oferta" id="oferta">
+  <div class="wrap">
+    <div class="caja">
+      <h2>Reels en 1 Hora</h2>
+      <div class="stack" aria-hidden="true">
+        <img src="https://www.starktechedu.com/img/reels/0-p1.jpg" alt="" style="left:0;top:30px;transform:rotate(-10deg)" loading="lazy">
+        <img src="https://www.starktechedu.com/img/reels/2-p1.jpg" alt="" style="left:60px;top:10px;transform:rotate(-4deg)" loading="lazy">
+        <img src="https://www.starktechedu.com/img/reels/1-p1.jpg" alt="" style="left:112px;top:0;z-index:3;transform:rotate(2deg)" loading="lazy">
+        <img src="https://www.starktechedu.com/img/reels/3-p1.jpg" alt="" style="right:40px;top:16px;z-index:2;transform:rotate(7deg)" loading="lazy">
+        <img src="https://www.starktechedu.com/img/reels/4-p1.jpg" alt="" style="right:0;top:38px;transform:rotate(12deg)" loading="lazy">
+      </div>
+      <ul class="incl">
+        <li><div>7 clases cortas en video<span>Una por día: cada día termina con un reel.</span></div></li>
+        <li><div>10 prompts listos para copiar<span>El Editor de Bolsillo, en PDF.</span></div></li>
+        <li><div>2 versiones: Claude y ChatGPT<span>Usa la IA que ya pagas.</span></div></li>
+        <li><div>3 bonos en PDF<span>Del celular a la compu · Si te trabas · ¿Claude o ChatGPT?</span></div></li>
+      </ul>
+      <div class="precio">
+        <div class="big">US$ 27</div>
+        <p>Pago único. Sin mensualidad con nosotros.</p>
+      </div>
+      <div class="antes"><b>Antes de pagar:</b> necesitas una <b>computadora</b> (el video lo grabas con el celular) y un plan de <b>Claude Pro o ChatGPT Plus</b> (unos US$20 al mes, se paga aparte).</div>
+      <a class="btn" href="https://reels-en-1-hora.impultienda.ar/checkout">QUIERO CREAR REELS PARA VENDER</a>
+      <div class="trust"><span>✓ Tarjeta, OXXO o SPEI</span><span>✓ Acceso por correo al pagar</span><span>✓ Garantía de 14 días</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 7. GARANTÍA ===== -->
+<section class="claro">
+  <div class="wrap gar">
+    <div class="gsello"><div><b>14</b>DÍAS DE<br>GARANTÍA</div></div>
+    <div>
+      <h2 class="mid">Haz los 7 reels. Si no te ahorró tiempo, <span class="v">te devolvemos el 100 %</span>.</h2>
+      <ol class="pasos">
+        <li>Completa el reto y edita tus 7 reels con los prompts del curso.</li>
+        <li>Envíalos a contacto@starktechedu.com.</li>
+        <li>Pide la devolución dentro de los 14 días de tu compra.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 8. PREGUNTAS ===== -->
+<section>
+  <div class="wrap" style="max-width:780px">
+    <h2 class="mid">Preguntas frecuentes</h2>
+    <details><summary>¿Me sirve si tengo tienda online?</summary><p>Sí. Está pensado para mostrar productos: los grabas con el celular y la IA arma el reel con cortes y subtítulos, listo para tu Instagram, Facebook o TikTok.</p></details>
+    <details><summary>¿Puedo hacerlo sin mostrar mi cara?</summary><p>Sí. La clase del día 5 es justo eso: reels con tus manos, tu producto o tu local.</p></details>
+    <details><summary>¿Qué herramientas necesito?</summary><p>Tu celular para grabar, una computadora para editar y un plan de Claude Pro o ChatGPT Plus (unos US$20 al mes, se paga aparte). No hay que instalar nada: todo se hace en el navegador.</p></details>
+    <details><summary>¿Necesito experiencia editando?</summary><p>No. Copias el prompt, subes tu video y la IA hace la edición. Desde el día 3 solo escribes "edita".</p></details>
+    <details><summary>¿Cuándo recibo el curso?</summary><p>Te llega un correo con el acceso a las clases y los PDF en cuanto se confirma tu pago.</p></details>
+    <details><summary>¿Cómo pago?</summary><p>En un pago único de US$27: con tarjeta de crédito o débito, en efectivo en OXXO o por SPEI. Con OXXO o SPEI, el acceso te llega cuando se acredita el pago.</p></details>
+    <details><summary>¿Cómo funciona la garantía?</summary><p>Haz el reto y edita tus 7 reels con los prompts del curso. Si sientes que no te ahorró tiempo, envíalos a contacto@starktechedu.com dentro de los 14 días de tu compra y te devolvemos el 100 %.</p></details>
+  </div>
+</section>
+
+<!-- ===== 9. CIERRE ===== -->
+<section class="cierre">
+  <div class="wrap">
+    <h2>PUEDES SEGUIR POSTERGANDO TUS VIDEOS O EMPEZAR A MOSTRAR TU NEGOCIO HOY</h2>
+    <p class="lead" style="margin:18px auto 0">En 7 días: tu editor IA guardado y una rutina para crear hasta 5 reels por semana en una hora.</p>
+    <p class="big" style="font-size:56px;margin-top:20px">US$ 27</p>
+    <a class="btn" href="https://reels-en-1-hora.impultienda.ar/checkout">QUIERO CREAR REELS PARA VENDER<small>Pago único · Tarjeta, OXXO o SPEI · Garantía de 14 días</small></a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Starktech Academy · contacto@starktechedu.com</p>
+    <p style="margin-top:8px">Los tiempos son los de nuestras pruebas y pueden variar. No prometemos ventas, seguidores ni visualizaciones. Claude y ChatGPT son marcas de sus dueños (Anthropic y OpenAI); no estamos afiliados a ellos.</p>
+    <p style="margin-top:8px"><a href="https://reels-en-1-hora.impultienda.ar/terminos">Términos y condiciones</a> · <a href="https://reels-en-1-hora.impultienda.ar/privacidad">Aviso de privacidad</a></p>
+    <p style="margin-top:8px">© 2026 Starktech Academy</p>
+  </div>
+</footer>
+
+<div class="barra"><div><b>US$ 27</b><br>Curso de 7 días · garantía 14 días</div><a href="#oferta">QUIERO CREAR REELS</a></div>
+
+<script>
+document.addEventListener('DOMContentLoaded',function(){var q=location.search;if(!q)return;document.querySelectorAll('a[href^="https://reels-en-1-hora.impultienda.ar/checkout"]').forEach(function(a){a.href=a.href.split('?')[0]+q;});});
+</script>
+</body>
+</html>
